@@ -1,93 +1,72 @@
-<!-- Banner animado -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Hola,%20soy%20Brian&fontSize=70&fontAlignY=35&animation=twinkling&fontColor=ffffff&desc=Desarrollador%20Python%20%7C%20Backend%20%7C%20UI/UX&descAlignY=55&descAlign=62" width="100%"/>
+  <img src="./assets/banner.svg" alt="Brian Romero" width="100%"/>
 </p>
 
-<!-- Efecto de escritura -->
 <p align="center">
-  <a href="https://github.com/dev-brian">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2DF9FF&center=true&vCenter=true&width=600&lines=Desarrollador+Backend+en+Python;Apasionado+por+UI%2FUX+Moderno;Entusiasta+de+Linux+y+Open+Source;Me+encanta+la+automatización" alt="Typing SVG" />
-  </a>
+  <img src="./assets/neofetch.gif" alt="brian@dev-brian neofetch: Monte Fuji en ASCII animado e información de perfil" width="100%"/>
 </p>
 
+<p align="center">
+  <img src="./assets/typing.svg" alt="Full Stack · Móvil · Cloud / Open to internships Jan–Apr 2027" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="mailto:dev.brianoctavio@gmail.com"><img src="./assets/btn-email.svg" alt="email" height="36"/></a>
+  <a href="https://www.linkedin.com/in/dev-brianoctavio/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="36"/></a>
+  <a href="https://dev-brian.github.io"><img src="./assets/btn-portafolio.svg" alt="Portafolio" height="36"/></a>
+  <a href="./cv/CV_Brian_Romero_ES.pdf"><img src="./assets/btn-cv-es.svg" alt="Descargar CV en español" height="36"/></a>
+  <a href="./cv/Brian_Romero_Resume_EN.pdf"><img src="./assets/btn-cv-en.svg" alt="Download resume in English" height="36"/></a>
+</p>
+
+### `~$ cat about.txt`
+
+Estudiante de Ingeniería en Desarrollo y Gestión de Software en la UT Tlaxcala y TSU titulado en Desarrollo de Software Multiplataforma. Desarrollo aplicaciones web, móviles y en la nube, desde el levantamiento de requerimientos con clientes reales hasta el despliegue con Docker y CI/CD. Trabajo en **Linux (CachyOS)**.
+
+<details>
+<summary><b>English</b></summary>
 <br/>
 
-<p align="center">
-  Soy un desarrollador que disfruta creando aplicaciones eficientes con un diseño visual impecable. Me gusta trabajar en una variedad de proyectos: desde herramientas matemáticas y simuladores, hasta automatizaciones y aplicaciones web completas. Mi entorno de desarrollo principal es <b>Linux (CachyOS)</b>.
-</p>
+Software Development and Management Engineering student at UT Tlaxcala, with a degree in Multiplatform Software Development. I build web, mobile and cloud apps, from gathering requirements with real clients to shipping with Docker and CI/CD. 525 hours of professional experience integrating a local LLM into Moodle on AWS. Scrum Master Certified Expert, team lead with a 1st place (2026) and a 2nd place (2025) at UTT hackathons. **Open to internships from January to April 2027** (on-site, hybrid or remote).
 
----
+</details>
 
-### 🚀 Sobre Mí
+### `~$ ls ~/proyectos`
 
-- 🔭 Actualmente trabajando en proyectos interesantes como **BioTracker** (un modelo nutricional con una UI moderna en Streamlit) y **Greenhouse Simulator** (FastAPI + Vite).
-- 🌱 Enfocado en mejorar mis habilidades en **Arquitectura de Software**, **Seguridad (nPhoneKIT)** y **Diseño UI/UX** (creando interfaces con "Glassmorphism" y modo oscuro).
-- 🛠️ Tengo experiencia en automatización de procesos, como mi proyecto **Music Downloader v2** con integración a Navidrome.
-- 🤔 Siempre buscando cómo optimizar y hacer que el código sea más limpio y mantenible.
-- 📫 Puedes contactarme en:<br>
-  <a href="mailto:dev.brianoctavio@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/brian-octavio-romero-arellano-a3ab10310/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/dev-brian"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+| Proyecto | Qué hace | Stack |
+|---|---|---|
+| [**GREEN TECH**](https://github.com/dev-brian/green-tech-app) | Monitoreo de invernaderos hidropónicos: PWA y app Android con dashboard en tiempo real, alertas por zona y caché offline | React 19 · TypeScript · Flutter · Firebase |
+| **TimeTracker** | Mide el tiempo de 11 contadores por cliente en un despacho contable: PWA + agente de escritorio. 1.er lugar hackathon UTT 2026, líder del equipo (repo privado) | React · Firebase · Python · SQLite |
+| [**E-commerce Pixoft**](https://github.com/dev-brian/MokeyDevHakaton) | Venta y renta de equipo de cómputo. 2.º lugar hackathon UTT 2025, líder del equipo | Django · PostgreSQL · Supabase |
+| [**SIAR**](https://github.com/dev-brian/appSIAR) | Inventario anti robo con RFID, dashboards y notificaciones push | Flutter · Firestore · FCM |
 
----
-
-### 💻 Mi Tech Stack
-
-<p align="center">
-  <!-- Lenguajes -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
-
-<p align="center">
-  <!-- Backend & Frameworks -->
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-</p>
-
-<p align="center">
-  <!-- Herramientas y SO -->
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux_CachyOS-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
----
-
-### 📈 Mis Estadísticas en GitHub
-
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=dev-brian&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estadísticas de dev-brian" />
-</div>
-
+<details>
+<summary><b>English</b></summary>
 <br/>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dev-brian&theme=tokyonight&hide_border=true&background=0D1117" alt="Racha en GitHub" />
-</div>
+| Project | What it does | Stack |
+|---|---|---|
+| [**GREEN TECH**](https://github.com/dev-brian/green-tech-app) | Hydroponic greenhouse monitoring: PWA and Android app with a real-time dashboard, zone alerts and offline cache | React 19 · TypeScript · Flutter · Firebase |
+| **TimeTracker** | Tracks time per client for 11 accountants at an accounting firm: PWA + desktop agent. 1st place, UTT hackathon 2026, team lead (private repo) | React · Firebase · Python · SQLite |
+| [**Pixoft e-commerce**](https://github.com/dev-brian/MokeyDevHakaton) | Sales and rental of computer equipment. 2nd place, UTT hackathon 2025, team lead | Django · PostgreSQL · Supabase |
+| [**SIAR**](https://github.com/dev-brian/appSIAR) | Anti-theft RFID inventory with dashboards and push notifications | Flutter · Firestore · FCM |
 
-<br/>
+</details>
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dev-brian&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Lenguajes más usados" />
-</div>
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-brian/dev-brian/pacman-output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-brian/dev-brian/pacman-output/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/dev-brian/dev-brian/pacman-output/pacman-contribution-graph.svg">
-  </picture>
-</div>
-
----
+### `~$ cat stack.txt`
 
 <p align="center">
-  <i>Construyendo soluciones eficientes y hermosas, una línea de código a la vez. 💻✨</i>
+  <img src="https://skillicons.dev/icons?i=react,ts,tailwind,flutter,py,django,fastapi,flask,postgres,firebase,aws,docker,githubactions,linux&perline=7" alt="Stack"/>
+</p>
+
+### `~$ git log --stats`
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=dev-brian&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Estadísticas"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dev-brian&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Lenguajes"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dev-brian&theme=tokyonight&hide_border=true&background=0D1117" alt="Racha"/>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dev-brian/dev-brian/pacman-output/pacman-contribution-graph-dark.svg" alt="pacman contribution graph"/>
 </p>
